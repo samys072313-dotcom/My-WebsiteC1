@@ -1,0 +1,11 @@
+h1{
+    text-align: center;
+    margin-top: 150px;
+    font-size: 60px;
+    font-family:cursive;
+    color: rgb(248, 237, 141);
+    background-color: rgb(68, 157, 247);
+}
+body{
+    background-image:linear-gradient(to bottom right,rgb(248, 237, 141),white,rgb(68, 157, 247));
+}
